@@ -20,4 +20,9 @@ public class UserMapper {
                 .email(user.getEmail())
                 .build();
     }
+    public static void updateUser(UserEntityDtoRequest dto, UserEntity entity){
+        entity.setName(dto.getName());
+        entity.setEmail(dto.getEmail());
+
+    }
 }
